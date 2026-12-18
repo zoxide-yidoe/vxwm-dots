@@ -1,0 +1,8 @@
+build/
+.cache/
+.kdev4/
+.ccls-cache/
+/.vs
+cmake-build-debug/
+.idea
+*.json

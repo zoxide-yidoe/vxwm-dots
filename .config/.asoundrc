@@ -1,0 +1,10 @@
+# ~/.asoundrc
+
+pcm.swapped {
+    type route
+    slave.pcm "default"
+    ttable.0.1 1
+    ttable.1.0 1
+}
+
+pcm.!default pcm.swapped   

@@ -1,0 +1,67 @@
+# For live loading general.live_config_reload = true
+[general]
+live_config_reload = false
+
+[window]
+dynamic_padding = true
+
+[window.padding]
+x = 10
+y = 10
+
+[font]
+size = 12
+
+[font.normal]
+family = "IosevkaNerdFontPropo"
+style = "Regular"
+
+
+[cursor.style]
+shape = "underline" # Options: Block, Underline, Beam
+blinking = "on"     # Options: Never, Off, On, Always, Inherit
+
+[env]
+WINIT_X11_SCALE_FACTOR = "1.0"   
+
+[cursor]
+smooth_motion = true
+smooth_motion_factor = 0.8
+smooth_motion_spring = 0.7
+smooth_motion_max_stretch_x = 3.5
+smooth_motion_max_stretch_y = 3.5
+smooth_motion_antijitter_ms = 75
+block_replace_shape = "underline"
+
+
+
+# Colors (Gruvbox dark)
+
+# Default colors
+[colors.primary]
+# hard contrast background = = '#1d2021'
+background = '#282828'
+# soft contrast background = = '#32302f'
+foreground = '#ebdbb2'
+
+# Normal colors
+[colors.normal]
+black   = '#282828'
+red     = '#cc241d'
+green   = '#98971a'
+yellow  = '#d79921'
+blue    = '#458588'
+magenta = '#b16286'
+cyan    = '#689d6a'
+white   = '#a89984'
+
+# Bright colors
+[colors.bright]
+black   = '#928374'
+red     = '#fb4934'
+green   = '#b8bb26'
+yellow  = '#fabd2f'
+blue    = '#83a598'
+magenta = '#d3869b'
+cyan    = '#8ec07c'
+white   = '#ebdbb2'

@@ -1,0 +1,22 @@
+name: 'Build OBS packages'
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+jobs:
+  obs-upload:
+    env:
+      OBS_AUTH: ${{ secrets.OBS_AUTH }}
+      OBS_PROJECT: ${{ secrets.OBS_PROJECT }}
+    runs-on: ubuntu-latest
+    container: archlinux:base-devel
+    steps:
+      - name: Install packages
+        run: pacman -Syu --noconfirm git
+      - uses: actions/checkout@v3
+        with:
+          submodules: true
+      - name: Run OBS Upload Script
+        run: .github/workflows/obs-upload.sh
