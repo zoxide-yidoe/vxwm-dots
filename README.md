@@ -12,6 +12,7 @@ doas xbps-install -S \
     rust cargo go
 ```
 -- 2. X11 and window manager development libraries
+
 -- These cover common dependencies for custom X11 window managers, compositors and utilities.
 
 ```bash
@@ -27,6 +28,7 @@ libconfig-devel libev-devel pixman-devel \
 libGL-devel libepoxy-devel
 ```
 
+-- 3. command build packages for cava,ueberzug
 
 ```bash
 sudo xbps-install -S \
@@ -39,9 +41,12 @@ libXv-devel libplacebo-devel \
 libjpeg-turbo-devel libpng-devel
 ```
 
-These cover common audio visualizer and media-library development requirements. Individual projects may need additional dependencies depending on their build options.
-4. Your desktop applications
-sudo xbps-install -S \
+-- These cover common audio visualizer and media-library development requirements. Individual projects may need additional dependencies depending on their build options.
+
+-- 4. Your desktop applications
+
+```bash
+doas xbps-install -S \
 picom neovim fish \
 mpv mpd \
 cava \
@@ -53,24 +58,32 @@ xinput xprop xwininfo \
 xdotool xclip xsel \
 xdg-utils xdg-user-dirs \
 dbus
+```
 
+--- You can build your own dmenu and VXWM rather than installing the repository versions.
 
-You can build your own dmenu and VXWM rather than installing the repository versions.
-5. Terminal and desktop integration
-sudo xbps-install -S \
-alacritty \
-fontconfig \
-freetype \
-noto-fonts-ttf \
+--- 5. Terminal and desktop integration
+
+```bash
+doas xbps-install -S \ \
+fontconfig-devel \
 xdg-desktop-portal \
 xdg-desktop-portal-gtk \
 xdg-desktop-portal-termfilechooser \
+```
 
 
-For MPD's terminal interface:
-sudo xbps-install -S rmpc
+-- For MPD's terminal interface:
+```bash
+doas xbps-install -S rmpc
+```
 
+you'll need build vxwm,cava,ueberzugpp,dmenu
 
-If rmpc isn't available in your configured repositories, you'll need to build it separately.
+and for terminal i use alacritty fork 
+also you'll have to compile all of it
 
+[alacritty smooth cursor](https://github.com/GregTheMadMonk/alacritty-smooth-cursor),
 
+you'll also need to compile if not up-to-date
+https://github.com/ueber-devel/ueberzug
