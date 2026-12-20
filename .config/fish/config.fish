@@ -1,16 +1,3 @@
---❯ cat ~/.config/fish/fish_variables
-# This file contains fish universal variable definitions.
-# VERSION: 3.0
-SETUVAR --export BROWSER:firefox
-SETUVAR --export TERMINAL:st
-SETUVAR _fisher_jorgebucaran_2F_fisher_files:\x7e/\x2econfig/fish/functions/fisher\x2efish\x1e\x7e/\x2econfig/fish/completions/fisher\x2efish
-SETUVAR _fisher_jorgebucaran_2F_hydro_files:\x7e/\x2econfig/fish/functions/fish_mode_prompt\x2efish\x1e\x7e/\x2econfig/fish/functions/fish_prompt\x2efish\x1e\x7e/\x2econfig/fish/conf\x2ed/hydro\x2efish
-SETUVAR _fisher_plugins:jorgebucaran/fisher\x1ejorgebucaran/hydro
-SETUVAR _fisher_upgraded_to_4_4:\x1d
-SETUVAR _hydro_git_2570:main\x20\u21932\x20
-SETUVAR fish_user_paths:/home/zoxide/\x2elocal/bin\x1e/home/zoxide/tools/local\x2dllms/llama\x2db12606\x1e/home/zoxide/run\x1e/opt\x1e/home/zoxide/\x2elocal/share/keyrings\x1e/home/zoxide/\x2elocal/lib\x1e/home/zoxide/\x2elocal/share
-~
---❯ cat ~/.config/fish/config.fish
 if status is-interactive
     set -g fish_greeting
     if test -x /usr/local/bin/neofetch
